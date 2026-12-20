@@ -2,7 +2,7 @@
 nav:
   - Jiao:               
     - Navigation:       index.md
-    - Profile:          profile.md
+    #- Profile:          profile.md
 
   - Infra:
     - Navigation:        src/infra/index.md
@@ -106,11 +106,15 @@ extra:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/infra.css
 
 extra_javascript:
   - https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML
+  - javascripts/infra-health.js
 
 markdown_extensions:
+  - attr_list
+  - md_in_html
   - pymdownx.details        # 详情折叠扩展
   # 代码块
   - pymdownx.superfences:
